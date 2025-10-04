@@ -2,6 +2,8 @@
 
 An Arduino-based musical instrument that plays "In the Hall of the Mountain King" by scaling the melody based on the **Schumann Resonance** (Earth's natural electromagnetic frequency of 7.83 Hz).
 
+![Demo](schumann_mountainking.gif)
+
 ## 🌍 About Schumann Resonance
 
 The Schumann Resonance is Earth's natural "heartbeat" - electromagnetic resonances in the cavity between Earth's surface and the ionosphere, with a fundamental frequency of approximately **7.83 Hz**. This project uses this natural frequency as a musical foundation.
